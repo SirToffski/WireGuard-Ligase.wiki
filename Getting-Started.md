@@ -2,6 +2,26 @@
 
 It's fairly simple to get started with using WireGuard-Ligase. There are a number of pre-requisites to consider.
 
+Table of Contents
+=================
+
+  * [Getting Started](#getting-started)
+     * [Pre-requisites](#pre-requisites)
+       * [Installing Wireguard](#installing-wireguard)
+         * [Ubuntu](#ubuntu)
+         * [Debian](#debian)
+         * [Fedora](#fedora)
+         * [RHEL / CentOS](#rhelcentos)
+         * [Mageia](#mageia)
+         * [Arch / Manjaro](#archmanjaro)
+         * [OpenSuse](#opensuse)
+         * [Alpine](#alpine)
+         * [NixOS](#nixos)
+         * [OpenWRT](#openwrt)
+         * [FreeBSD](#freebsd)
+         * [macOS Homebrew](#macos-homebrew)
+      * [Using WireGuard-Ligase](#using-wireguard-ligase)
+
 ## Pre-requisites
 * A server running Linux, with a publicly routable IPv4 address.
 * A sudo user to build server configuration and install all required software.
@@ -31,7 +51,7 @@ $ sudo dnf copr enable jdoss/wireguard
 $ sudo dnf install wireguard-dkms wireguard-tools
 ```
 
-#### RHEL / CentOS
+#### RHEL/CentOS
 ```bash
 $ sudo curl -Lo /etc/yum.repos.d/wireguard.repo https://copr.fedorainfracloud.org/coprs/jdoss/wireguard/repo/epel-7/jdoss-wireguard-epel-7.repo
 $ sudo yum install epel-release
@@ -43,7 +63,7 @@ $ sudo yum install wireguard-dkms wireguard-tools
 $ sudo urpmi wireguard-tools
 ```
 
-#### Arch / Manjaro
+#### Arch/Manjaro
 ```bash
 $ sudo pacman -S wireguard-tools
 ```

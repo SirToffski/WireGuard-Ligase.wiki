@@ -10,3 +10,5 @@ Welcome to **WireGuard-Ligase** wiki. The home page will serve as a starting poi
   * Advanced Setup
   * Client Setup
   * Iptables
+
+![](https://raw.githubusercontent.com/SirToffski/WireGuard-Ligase/master/doc/icon-cropped.png)

@@ -1,1 +1,0 @@
-![](https://raw.githubusercontent.com/SirToffski/WireGuard-Ligase/master/doc/icon-cropped.png)

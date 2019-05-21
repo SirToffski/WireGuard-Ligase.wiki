@@ -1,0 +1,12 @@
+## Welcome!
+
+Welcome to **WireGuard-Ligase** wiki. The home page will serve as a starting point, linking other parts of the wiki together.
+
+
+* [About the project](https://github.com/SirToffski/WireGuard-Ligase/wiki/About-the-project)
+* User guide
+  * Getting started
+  * Quick Setup
+  * Advanced Setup
+  * Client Setup
+  * Iptables

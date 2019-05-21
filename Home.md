@@ -5,7 +5,7 @@ Welcome to **WireGuard-Ligase** wiki. The home page will serve as a starting poi
 
 * [About the project](https://github.com/SirToffski/WireGuard-Ligase/wiki/About-the-project)
 * User guide
-  * Getting started
+  * [Getting Started](https://github.com/SirToffski/WireGuard-Ligase/wiki/Getting-Started)
   * Quick Setup
   * Advanced Setup
   * Client Setup

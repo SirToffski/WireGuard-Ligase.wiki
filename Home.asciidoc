@@ -1,4 +1,3 @@
-= Home
 ifdef::env-github[]
 :imagesdir: doc/
 endif::[]

@@ -33,10 +33,10 @@ Currently Arch, CentOS, Debian, Fedora, Manjaro and Ubuntu are supported - meani
 * Configure distro-specific firewall rules. For example, CentOS will frequently use `firewalld`, hence `firewall-cmd` will be used instead of `iptables`. One notable exception is CentOS 7 running on AWS EC2 - which does not come with `firewalld` pre-installed. In this case the script knows it's running on CentOS without `firewalld` and will use `iptables` instead.
 * In addition to configuring `iptables` the script is aware of how to make `iptables` rules persistent on supported distributions. For example on Ubuntu `iptables-persistent` package will be used. On CentOS, Arch/Manjaro - `iptables-service` package is used instead.
 * The script will still run on unsupported platform. 
- * In this case the script WILL:
-  * Build server and client configuration
- * Will NOT:
-  * Install WireGuard
+  * In this case the script WILL:
+    * Build server and client configuration
+  * Will NOT:
+    * Install WireGuard
   * Pre-configure firewall rules
 
 ### Installing Wireguard

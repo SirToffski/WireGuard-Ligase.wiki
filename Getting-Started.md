@@ -23,9 +23,21 @@ Table of Contents
       * [Using WireGuard-Ligase](#using-wireguard-ligase)
 
 ## Pre-requisites
-* A server running Linux, with a publicly routable IPv4 address.
+* A server running Linux.
 * A sudo user to build server configuration and install all required software.
-* WireGuard software must be installed on the server before using this project. See below for installation guides for common Linux distributions.
+
+## Supported Distributions
+
+Currently Arch, CentOS, Debian, Fedora, Manjaro and Ubuntu are supported - meaning the script can:
+* Check if WireGuard is installed. If WireGuard is not installed, the user will be offered to have it installed automatically.
+* Configure distro-specific firewall rules. For example, CentOS will frequently use `firewalld`, hence `firewall-cmd` will be used instead of `iptables`. One notable exception is CentOS 7 running on AWS EC2 - which does not come with `firewalld` pre-installed. In this case the script knows it's running on CentOS without `firewalld` and will use `iptables` instead.
+* In addition to configuring `iptables` the script is aware of how to make `iptables` rules persistent on supported distributions. For example on Ubuntu `iptables-persistent` package will be used. On CentOS, Arch/Manjaro - `iptables-service` package is used instead.
+* The script will still run on unsupported platform. 
+ * In this case the script WILL:
+  * Build server and client configuration
+ * Will NOT:
+  * Install WireGuard
+  * Pre-configure firewall rules
 
 ### Installing Wireguard
 For a comprehensive list, check out the official website with [installation guides](https://www.wireguard.com/install/). This Wiki will provide installation steps for the most common distributions.

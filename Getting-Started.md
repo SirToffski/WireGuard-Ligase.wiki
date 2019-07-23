@@ -37,7 +37,7 @@ Currently Arch, CentOS, Debian, Fedora, Manjaro and Ubuntu are supported - meani
     * Build server and client configuration
   * Will NOT:
     * Install WireGuard
-  * Pre-configure firewall rules
+    * Pre-configure firewall rules
 
 ### Installing Wireguard
 For a comprehensive list, check out the official website with [installation guides](https://www.wireguard.com/install/). This Wiki will provide installation steps for the most common distributions.

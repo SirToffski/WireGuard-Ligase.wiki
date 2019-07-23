@@ -168,4 +168,3 @@ Let's begin. Please select from one of the following options:
 
 ----------------------------------
 ```
-NOTE: The helper script itself does not require sudo privilledges to run, it will promnt user for a sudo password when one of the options is chosen. However, it is **recommended** to run the script as a sudo in order to avoid potential issues.

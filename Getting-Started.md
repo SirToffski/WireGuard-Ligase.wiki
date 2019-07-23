@@ -40,7 +40,7 @@ Currently Arch, CentOS, Debian, Fedora, Manjaro and Ubuntu are supported - meani
     * Pre-configure firewall rules
 
 ### Installing Wireguard
-For a comprehensive list, check out the official website with [installation guides](https://www.wireguard.com/install/). This Wiki will provide installation steps for the most common distributions.
+As discussed in [supported distributions](#supported-distributions), the script can install WireGuard packages on Arch, CentOS, Debian, Fedora, Manjaro and Ubuntu. Other platforms will need to manually install WireGuard packages. (For a comprehensive list, check out the official website with [installation guides](https://www.wireguard.com/install/). This Wiki will provide installation steps for the most common distributions.
 
 #### Ubuntu
 ```bash
